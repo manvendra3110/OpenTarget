@@ -2,12 +2,9 @@
 
 An **agentic AI system** that combines the [Open Targets Platform](https://platform.opentargets.org/) GraphQL API with LLM-powered reasoning to answer complex questions about **diseases, drugs, and gene targets**.
 
-The repository ships two complementary systems:
-
 | Component | Description |
 |-----------|-------------|
 | **`open_targets_agentic_ai/`** | Multi-agent pipeline (Planner → Researcher → Reasoning → Response) backed by Groq LLM and Open Targets API |
-| **`biochirp_code/`** | Docker-based biomedical QA service using TTD, CTD & HCDT databases with semantic search (Qdrant) |
 | **`opentarget_functions/`** | Standalone function library for Open Targets API queries |
 
 ---
@@ -102,15 +99,6 @@ OpenTarget/
 │   ├── notebooks/               # Jupyter experiments
 │   └── data/                    # Runtime: cache, logs, memory (git-ignored)
 │
-├── biochirp_code/               # BioChirp QA system (Docker microservices)
-│   └── biochirp/
-│       ├── app/                 # Tool services (planner, semantic, fuzzy, …)
-│       ├── config/              # Settings, schemas, guardrails
-│       ├── database/            # TTD, CTD, HCDT data stores
-│       ├── evaluation/          # Benchmarks (MCQ, SQL, MCP, robustness)
-│       ├── frontend/            # Web UI
-│       └── docker-compose.yml
-│
 ├── opentarget_functions/        # Standalone Open Targets function library
 │
 ├── *.ipynb                      # Top-level exploration notebooks
@@ -148,18 +136,6 @@ All tools query the **Open Targets Platform GraphQL API v4** via an async `httpx
 
 ---
 
-## BioChirp (Docker)
-
-See [`biochirp_code/biochirp/README.md`](biochirp_code/biochirp/README.md) for the full Docker-based setup of the BioChirp QA system (TTD, CTD, HCDT databases + Qdrant semantic search).
-
-```bash
-cd biochirp_code/biochirp
-cp .env.example .env   # fill in API keys
-docker compose up --build -d
-```
-
----
-
 ## Technologies
 
 | Layer | Technology |
@@ -168,8 +144,7 @@ docker compose up --build -d
 | Data | [Open Targets Platform](https://platform.opentargets.org/) GraphQL API v4 |
 | HTTP | httpx (async, retry, pagination) |
 | Data processing | pandas |
-| Deployment | Docker (BioChirp services) |
-| Semantic search | Qdrant (BioChirp) |
+
 
 ---
 

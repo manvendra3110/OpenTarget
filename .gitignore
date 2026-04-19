@@ -45,14 +45,8 @@ open_targets_agentic_ai/data/memory/
 *.parquet
 *.pkl
 
-# ─── Large data files ────────────────────────────────────
-biochirp_code/biochirp/database/ttd/*.txt
-biochirp_code/biochirp/evaluation/OpenTarget/*.json
-biochirp_code/biochirp/evaluation/same_question_robustness/**/*.json
+# ─── Misc binary ─────────────────────────────────────────
 *.zip
-
-# ─── Docker volumes ──────────────────────────────────────
-qdrant_storage/
 
 # ─── Misc ────────────────────────────────────────────────
 *.docx
