@@ -1,0 +1,59 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ─── Virtual environments ────────────────────────────────
+venv/
+.venv/
+open_targets_agentic_ai/.venv/
+ENV/
+env/
+
+# ─── IDE / Editor ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ─── Jupyter Notebook checkpoints ────────────────────────
+.ipynb_checkpoints/
+
+# ─── Environment variables / secrets ─────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── OS files ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Data / Cache / Logs (runtime artifacts) ─────────────
+open_targets_agentic_ai/data/cache/
+open_targets_agentic_ai/data/logs/
+open_targets_agentic_ai/data/memory/
+*.parquet
+*.pkl
+
+# ─── Large data files ────────────────────────────────────
+biochirp_code/biochirp/database/ttd/*.txt
+biochirp_code/biochirp/evaluation/OpenTarget/*.json
+biochirp_code/biochirp/evaluation/same_question_robustness/**/*.json
+*.zip
+
+# ─── Docker volumes ──────────────────────────────────────
+qdrant_storage/
+
+# ─── Misc ────────────────────────────────────────────────
+*.docx
+results/

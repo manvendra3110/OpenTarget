@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opentarget-agentic-ai"
+version = "0.1.0"
+description = "Agentic AI system for biomedical research using Open Targets Platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Manvendra Singh", email = "manvendra3110@gmail.com"},
+]
+keywords = ["bioinformatics", "open-targets", "agentic-ai", "drug-discovery", "biomedical"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "requests",
+    "pandas",
+    "httpx",
+    "pydantic",
+    "truststore",
+    "groq",
+    "nest-asyncio",
+    "jupyter",
+]
+
+[project.urls]
+Homepage = "https://github.com/manvendra3110/OpenTarget"
+Repository = "https://github.com/manvendra3110/OpenTarget"
+Issues = "https://github.com/manvendra3110/OpenTarget/issues"
+
+[tool.setuptools.packages.find]
+include = ["open_targets_agentic_ai*", "opentarget_functions*"]

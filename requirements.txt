@@ -1,0 +1,8 @@
+requests
+pandas
+httpx
+pydantic
+truststore
+groq
+nest-asyncio
+jupyter

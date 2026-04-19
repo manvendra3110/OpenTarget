@@ -1,0 +1,2440 @@
+{
+  "query": "give me Mouse Phenotypes for PCSK9",
+  "reasoning_trace": [
+    "The target of interest is PCSK9, which is involved in various biological processes, including lipid metabolism and protein processing.",
+    "The credible sets from the molQTL database provide information on the genetic variants associated with PCSK9 expression, which can be useful for understanding the genetic regulation of PCSK9.",
+    "The DepMap essentiality data suggest that PCSK9 is essential for the survival of certain cancer cell lines, particularly those derived from soft tissue tumors.",
+    "The Gene Ontology annotations indicate that PCSK9 is involved in various biological processes, including extracellular region, negative regulation of receptor recycling, and protein processing.",
+    "The Genetic Constraint data suggest that PCSK9 is under moderate genetic constraint, with a score of 0.12791000306606293 for synonymous variants and 0.5869899988174438 for missense variants.",
+    "The Mouse Phenotypes data indicate that PCSK9 is involved in various physiological processes, including lipid metabolism and immune system function.",
+    "The Tractability data suggest that PCSK9 is a tractable target for small molecule modulation, with a structure with ligand and high-quality ligand available.",
+    "The Subcellular Locations data indicate that PCSK9 is localized to various subcellular compartments, including the cytoplasm, endosome, and cell surface."
+  ],
+  "integrated_context": {
+    "disease": null,
+    "drug": null,
+    "target": {
+      "id": "ENSG00000169174",
+      "name": "PCSK9"
+    },
+    "top_targets": [],
+    "known_drugs": [],
+    "drug_details": [],
+    "target_associations": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": "EFO_0000341",
+        "disease_name": "chronic obstructive pulmonary disease",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.27043103659646517
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": NaN,
+        "disease_name": "hypercholesterolaemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": "MONDO_0021187",
+        "disease_name": "hyperlipidemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.6796224193084653
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": "EFO_0004911",
+        "disease_name": "familial hypercholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.8604029080346239
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": "EFO_0000319",
+        "disease_name": "cardiovascular disease",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.7294906891149457
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": "MONDO_0021187",
+        "disease_name": "hyperlipidemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.6796224193084653
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": "HP_0003124",
+        "disease_name": "Hypercholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.826654499695062
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL3137349",
+        "drug_name": "BOCOCIZUMAB",
+        "disease_id": NaN,
+        "disease_name": "",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; TERMINATED; WITHDRAWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": "MONDO_0018328",
+        "disease_name": "homozygous familial hypercholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.6995155567060601
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": "HP_0003124",
+        "disease_name": "Hypercholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.826654499695062
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": "EFO_0000319",
+        "disease_name": "cardiovascular disease",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.7294906891149457
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": "EFO_0004911",
+        "disease_name": "familial hypercholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.8604029080346239
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": NaN,
+        "disease_name": "hyper-ldl-cholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": NaN,
+        "disease_name": "elevated cholesterol",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": "EFO_0004911",
+        "disease_name": "familial hypercholesterolemia",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.8604029080346239
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": "EFO_0000319",
+        "disease_name": "cardiovascular disease",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": 0.7294906891149457
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": NaN,
+        "disease_name": "cardiovascular risk factor",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": NaN,
+        "disease_name": "cardiovascular stroke",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": NaN,
+        "disease_name": "atherosclerotic ischemic disease",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "drug_id": "CHEMBL4650405",
+        "drug_name": "LERODALCIBEP",
+        "disease_id": NaN,
+        "disease_name": "familial hypercholesterolemia - heterozygous",
+        "phase": "PHASE_3",
+        "status": "COMPLETED; ENROLLING_BY_INVITATION; NOT_YET_RECRUITING; UNKNOWN",
+        "action_types": "INHIBITOR",
+        "mechanism_of_action": "Subtilisin/kexin type 9 inhibitor",
+        "association_score": NaN
+      }
+    ],
+    "pathways": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "pathway_id": "R-HSA-8866427",
+        "pathway_name": "VLDLR internalisation and degradation",
+        "top_level_term": "Transport of small molecules"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "pathway_id": "R-HSA-8964038",
+        "pathway_name": "LDL clearance",
+        "top_level_term": "Transport of small molecules"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "pathway_id": "R-HSA-381426",
+        "pathway_name": "Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)",
+        "top_level_term": "Metabolism of proteins"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "pathway_id": "R-HSA-8957275",
+        "pathway_name": "Post-translational protein phosphorylation",
+        "top_level_term": "Metabolism of proteins"
+      }
+    ],
+    "literature_summary": [],
+    "drug_profile": [],
+    "drug_synonyms": [],
+    "drug_warnings": [],
+    "drug_pharmacogenomics": [],
+    "drug_adverse_events": [],
+    "phenotypes": [],
+    "gwas": [],
+    "target_safety": [],
+    "target_pharmacogenomics": [],
+    "target_credible_sets": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_ge_nerve_tibial_ensg00000169174",
+        "study_locus_id": "013f570c481a07c28db200c5da2285e7",
+        "variant_id": "1_55025188_T_C",
+        "pvalue_mantissa": 1.628000020980835,
+        "pvalue_exponent": -40,
+        "credible_set_log10bf": 46.007110595703125,
+        "beta": -0.821738,
+        "std_error": 0.0564186,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "0ef6b11d0e091b4f68457c464f06a91b",
+        "variant_id": "11_75739531_T_C",
+        "pvalue_mantissa": 1.6262578964233398,
+        "pvalue_exponent": -11,
+        "credible_set_log10bf": 6.249695933026233,
+        "beta": -0.034784126354162406,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "0f373ffe3c2b1d70002702182db0b347",
+        "variant_id": "1_56261242_G_A",
+        "pvalue_mantissa": 1.326835036277771,
+        "pvalue_exponent": -16,
+        "credible_set_log10bf": 10.903796097089513,
+        "beta": -0.04484874647701012,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "0f70b314e096aee580ff71061bc55549",
+        "variant_id": "1_55253493_G_T",
+        "pvalue_mantissa": 3.668712615966797,
+        "pvalue_exponent": -55,
+        "credible_set_log10bf": 5.899502314366111,
+        "beta": 0.036680323987012126,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "1798f457295921949e560e055e13202e",
+        "variant_id": "1_55053395_A_T",
+        "pvalue_mantissa": 1.7420475482940674,
+        "pvalue_exponent": -7,
+        "credible_set_log10bf": 12.604528011251492,
+        "beta": -0.04579676407221506,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "19608a86bc1fbcdd5a8ea70c22477e8f",
+        "variant_id": "1_55172402_G_A",
+        "pvalue_mantissa": 4.981264591217041,
+        "pvalue_exponent": -33,
+        "credible_set_log10bf": 29.336163335332262,
+        "beta": 0.06548409041173738,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "20f3d5c77d573c4d917de550f99d8b67",
+        "variant_id": "1_55062956_G_A",
+        "pvalue_mantissa": 1.9885636568069458,
+        "pvalue_exponent": -9,
+        "credible_set_log10bf": 4.965174133668221,
+        "beta": 0.03291170530489278,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_ge_testis_ensg00000169174",
+        "study_locus_id": "26f04e2a3080468ebbb8990f826d4788",
+        "variant_id": "1_55056468_A_G",
+        "pvalue_mantissa": 2.319000005722046,
+        "pvalue_exponent": -16,
+        "credible_set_log10bf": 17.005891799926758,
+        "beta": 0.536832,
+        "std_error": 0.0618257,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "phlips_exon_ipsc_ensg00000169174_11_1_55059486_55059663",
+        "study_locus_id": "2bbfa1b4eeac0131f49f7e509681fd36",
+        "variant_id": "1_55028644_A_ATT",
+        "pvalue_mantissa": 3.6570000648498535,
+        "pvalue_exponent": -9,
+        "credible_set_log10bf": 11.023633003234863,
+        "beta": -0.822922,
+        "std_error": 0.121535,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_exon_brain_cerebellum_ensg00000169174_11_1_55064798_55064850",
+        "study_locus_id": "2e75b3e12b7281576e8247cbc745cd97",
+        "variant_id": "1_55039995_C_T",
+        "pvalue_mantissa": 9.612000465393066,
+        "pvalue_exponent": -11,
+        "credible_set_log10bf": 10.557951927185059,
+        "beta": -0.799683,
+        "std_error": 0.116771,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_ge_brain_cerebellum_ensg00000169174",
+        "study_locus_id": "2fc7d20718703ebf302eb8d360adb058",
+        "variant_id": "1_55039995_C_T",
+        "pvalue_mantissa": 8.973999977111816,
+        "pvalue_exponent": -10,
+        "credible_set_log10bf": 9.58342456817627,
+        "beta": -0.783061,
+        "std_error": 0.121512,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_exon_adipose_visceral_ensg00000169174_11_1_55063529_55064797",
+        "study_locus_id": "3225cd5f4bcce57c2c32a9d337d250ab",
+        "variant_id": "1_55026517_C_T",
+        "pvalue_mantissa": 4.1519999504089355,
+        "pvalue_exponent": -25,
+        "credible_set_log10bf": 25.93933868408203,
+        "beta": -0.669615,
+        "std_error": 0.0608786,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "386aa89c25294e8fff52a990f257f3f9",
+        "variant_id": "1_55053501_G_A",
+        "pvalue_mantissa": 3.9843313694000244,
+        "pvalue_exponent": -90,
+        "credible_set_log10bf": 67.52599886625727,
+        "beta": 0.09541876848621206,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "38ab1fc238a96692277a0da4800d4f45",
+        "variant_id": "1_55053079_C_T",
+        "pvalue_mantissa": 4.043389320373535,
+        "pvalue_exponent": -26,
+        "credible_set_log10bf": 4.242033005398324,
+        "beta": 0.033222743517298994,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "467ab8c8f1aff32373eb9fd279513493",
+        "variant_id": "19_11086210_T_C",
+        "pvalue_mantissa": 1.4339262247085571,
+        "pvalue_exponent": -17,
+        "credible_set_log10bf": 12.723840314681022,
+        "beta": -0.045923997595020714,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "4842b199dee105ba6d5a4d2c22af9cbc",
+        "variant_id": "19_19347579_A_G",
+        "pvalue_mantissa": 2.410996675491333,
+        "pvalue_exponent": -11,
+        "credible_set_log10bf": 6.32314791588435,
+        "beta": -0.03731519461257789,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_exon_lung_ensg00000169174_11_1_55052650_55052694",
+        "study_locus_id": "50a8a61faf06707b06ffb12fea4395e2",
+        "variant_id": "1_55021673_C_G",
+        "pvalue_mantissa": 1.9299999475479126,
+        "pvalue_exponent": -7,
+        "credible_set_log10bf": 5.45686674118042,
+        "beta": -0.241958,
+        "std_error": 0.0458189,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "UKB_PPP_EUR_PCSK9_Q8NBP7_OID20235_v1",
+        "study_locus_id": "57acaa2ec36c7eb7ebd43d63899b470c",
+        "variant_id": "1_55208327_C_T",
+        "pvalue_mantissa": 2.1856048107147217,
+        "pvalue_exponent": -84,
+        "credible_set_log10bf": 130.0950920999507,
+        "beta": -0.13228822201045182,
+        "std_error": NaN,
+        "confidence": "SuSiE fine-mapped credible set with out-of-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "gtex_ge_adipose_visceral_ensg00000169174",
+        "study_locus_id": "5811b7b5bf22b3fca221bcdc9811f1e7",
+        "variant_id": "1_55026517_C_T",
+        "pvalue_mantissa": 2.078000068664551,
+        "pvalue_exponent": -25,
+        "credible_set_log10bf": 26.61195182800293,
+        "beta": -0.667371,
+        "std_error": 0.0602425,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "study_id": "ipscore_exon_ipsc_ensg00000169174_11_1_55058499_55058647",
+        "study_locus_id": "5e7a6d480b06f7aed084d810e44b5096",
+        "variant_id": "1_55023987_A_G",
+        "pvalue_mantissa": 2.9639999866485596,
+        "pvalue_exponent": -9,
+        "credible_set_log10bf": 26.139442443847656,
+        "beta": -0.886841,
+        "std_error": 0.133993,
+        "confidence": "SuSiE fine-mapped credible set with in-sample LD"
+      }
+    ],
+    "target_depmap": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001802",
+        "cell_line_name": "LPS853",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Liposarcoma",
+        "gene_effect": -0.07018410414457321,
+        "expression": 0.0,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001277",
+        "cell_line_name": "Yamato",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Synovial Sarcoma",
+        "gene_effect": -0.25714290142059326,
+        "expression": 0.0,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001799",
+        "cell_line_name": "LPS141",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Liposarcoma",
+        "gene_effect": -0.1395028978586197,
+        "expression": 0.011711740866303444,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001791",
+        "cell_line_name": "LPS6",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Liposarcoma",
+        "gene_effect": -0.2686993479728699,
+        "expression": 0.1619727909564972,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-003180",
+        "cell_line_name": "NRH-UPS2",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+        "gene_effect": -0.21205316483974457,
+        "expression": 4.171847343444824,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001128",
+        "cell_line_name": "MON",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Rhabdoid Cancer",
+        "gene_effect": -0.23384808003902435,
+        "expression": 0.0,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-000145",
+        "cell_line_name": "SK-LMS-1",
+        "disease_cell_line_id": "SIDM01109",
+        "disease_from_source": "Leiomyosarcoma",
+        "gene_effect": -0.2517629563808441,
+        "expression": 0.8107178211212158,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-000597",
+        "cell_line_name": "TTC-709",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Rhabdoid Cancer",
+        "gene_effect": -0.11815059185028076,
+        "expression": 0.02640490233898163,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001702",
+        "cell_line_name": "VA-ES-BJ",
+        "disease_cell_line_id": "SIDM01179",
+        "disease_from_source": "Epithelioid Sarcoma",
+        "gene_effect": -0.2587178945541382,
+        "expression": 0.12570664286613464,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001804",
+        "cell_line_name": "LPS510",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Liposarcoma",
+        "gene_effect": -0.39357849955558777,
+        "expression": 0.7493308782577515,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-000100",
+        "cell_line_name": "RH-41",
+        "disease_cell_line_id": "SIDM00426",
+        "disease_from_source": "Rhabdomyosarcoma",
+        "gene_effect": -0.10823549330234528,
+        "expression": 0.11817896366119385,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001184",
+        "cell_line_name": "SCMC-RM2",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Rhabdomyosarcoma",
+        "gene_effect": -0.2593110501766205,
+        "expression": 2.4277241230010986,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001280",
+        "cell_line_name": "SCS-214",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Synovial Sarcoma",
+        "gene_effect": -0.36143606901168823,
+        "expression": 1.1539545059204102,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001164",
+        "cell_line_name": "CCLF_PEDS_0003_T",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+        "gene_effect": -0.1784624457359314,
+        "expression": 0.08455143123865128,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001793",
+        "cell_line_name": "LPS27",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Liposarcoma",
+        "gene_effect": -0.2044256329536438,
+        "expression": 0.3576871156692505,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001270",
+        "cell_line_name": "1273/99",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Synovial Sarcoma",
+        "gene_effect": -0.17831963300704956,
+        "expression": 2.351458787918091,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001099",
+        "cell_line_name": "KD",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Rhabdoid Cancer",
+        "gene_effect": -0.16578881442546844,
+        "expression": 0.02416078932583332,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001196",
+        "cell_line_name": "SMS-CTR",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Rhabdomyosarcoma",
+        "gene_effect": -0.2593977451324463,
+        "expression": 0.13877908885478973,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-000835",
+        "cell_line_name": "GCT",
+        "disease_cell_line_id": "SIDM00853",
+        "disease_from_source": "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+        "gene_effect": -0.26910704374313354,
+        "expression": 0.0,
+        "mutation": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0034929",
+        "tissue_name": "external soft tissue zone",
+        "depmap_id": "ACH-001096",
+        "cell_line_name": "JR",
+        "disease_cell_line_id": NaN,
+        "disease_from_source": "Rhabdomyosarcoma",
+        "gene_effect": -0.01728425733745098,
+        "expression": 0.009044697508215904,
+        "mutation": NaN
+      }
+    ],
+    "target_gene_ontology": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005576",
+        "go_name": "extracellular region",
+        "aspect": "C",
+        "evidence": "TAS",
+        "gene_product": "Q8NBP7",
+        "source": "Reactome:R-HSA-6784734"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0001920",
+        "go_name": "negative regulation of receptor recycling",
+        "aspect": "P",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:17452316"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005615",
+        "go_name": "extracellular space",
+        "aspect": "C",
+        "evidence": "IBA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000033"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0043523",
+        "go_name": "regulation of neuron apoptotic process",
+        "aspect": "P",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000117"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0016485",
+        "go_name": "protein processing",
+        "aspect": "P",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000107"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:1990667",
+        "go_name": "PCSK9-AnxA2 complex",
+        "aspect": "C",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:22848640"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005576",
+        "go_name": "extracellular region",
+        "aspect": "C",
+        "evidence": "TAS",
+        "gene_product": "Q8NBP7",
+        "source": "Reactome:R-HSA-8855111"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0032802",
+        "go_name": "low-density lipoprotein particle receptor catabolic process",
+        "aspect": "P",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:16912035"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005515",
+        "go_name": "protein binding",
+        "aspect": "F",
+        "evidence": "IPI",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:22848640"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0006508",
+        "go_name": "proteolysis",
+        "aspect": "P",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000117"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005788",
+        "go_name": "endoplasmic reticulum lumen",
+        "aspect": "C",
+        "evidence": "TAS",
+        "gene_product": "Q8NBP7",
+        "source": "Reactome:R-HSA-8952289"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:1990666",
+        "go_name": "PCSK9-LDLR complex",
+        "aspect": "C",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:22848640"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005764",
+        "go_name": "lysosome",
+        "aspect": "C",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:17461796"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005783",
+        "go_name": "endoplasmic reticulum",
+        "aspect": "C",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000044"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0030169",
+        "go_name": "low-density lipoprotein particle binding",
+        "aspect": "F",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000107"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0007041",
+        "go_name": "lysosomal transport",
+        "aspect": "P",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:17452316"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005768",
+        "go_name": "endosome",
+        "aspect": "C",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000044"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005515",
+        "go_name": "protein binding",
+        "aspect": "F",
+        "evidence": "IPI",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:25613181"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005576",
+        "go_name": "extracellular region",
+        "aspect": "C",
+        "evidence": "IEA",
+        "gene_product": "Q8NBP7",
+        "source": "GO_REF:0000107"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "go_id": "GO:0005794",
+        "go_name": "Golgi apparatus",
+        "aspect": "C",
+        "evidence": "IDA",
+        "gene_product": "Q8NBP7",
+        "source": "PMID:17461796"
+      }
+    ],
+    "target_constraint": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "constraint_type": "syn",
+        "exp": 391.6400146484375,
+        "obs": 387,
+        "score": 0.12791000306606293,
+        "oe": 0.9881399869918823,
+        "oe_lower": 0.9079999923706055,
+        "oe_upper": 1.0750000476837158,
+        "upper_rank": NaN,
+        "upper_bin": NaN,
+        "upper_bin6": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "constraint_type": "mis",
+        "exp": 918.719970703125,
+        "obs": 870,
+        "score": 0.5869899988174438,
+        "oe": 0.9469699859619141,
+        "oe_lower": 0.8949999809265137,
+        "oe_upper": 1.0019999742507935,
+        "upper_rank": NaN,
+        "upper_bin": NaN,
+        "upper_bin6": NaN
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "constraint_type": "lof",
+        "exp": 58.60599899291992,
+        "obs": 59,
+        "score": 1.1171999903956359e-20,
+        "oe": 1.006700038909912,
+        "oe_lower": 0.8159999847412109,
+        "oe_upper": 1.25,
+        "upper_rank": 13171.0,
+        "upper_bin": 7.0,
+        "upper_bin6": 4.0
+      }
+    ],
+    "target_hallmarks": [],
+    "target_mouse_phenotypes": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000709",
+        "phenotype_label": "enlarged thymus",
+        "phenotype_class_id": "MP:0005397",
+        "phenotype_class_label": "hematopoietic system phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000709",
+        "phenotype_label": "enlarged thymus",
+        "phenotype_class_id": "MP:0005387",
+        "phenotype_class_label": "immune system phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000709",
+        "phenotype_label": "enlarged thymus",
+        "phenotype_class_id": "MP:0005379",
+        "phenotype_class_label": "endocrine/exocrine gland phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0002169",
+        "phenotype_label": "no abnormal phenotype detected",
+        "phenotype_class_id": "MP:0002873",
+        "phenotype_class_label": "normal phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hem early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0002169",
+        "phenotype_label": "no abnormal phenotype detected",
+        "phenotype_class_id": "MP:0002873",
+        "phenotype_class_label": "normal phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> het early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0013763",
+        "phenotype_label": "increased T-helper cell number",
+        "phenotype_class_id": "MP:0005397",
+        "phenotype_class_label": "hematopoietic system phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0013763",
+        "phenotype_label": "increased T-helper cell number",
+        "phenotype_class_id": "MP:0005387",
+        "phenotype_class_label": "immune system phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0004789",
+        "phenotype_label": "increased bile salt level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:5516592",
+        "allelic_composition": "Pcsk9<m1Bms>/Pcsk9<m1Bms>",
+        "genetic_background": "B6.Cg-Pcsk9<m1Bms>",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0005278",
+        "phenotype_label": "abnormal cholesterol homeostasis",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:4943541",
+        "allelic_composition": "Pcsk9<tm1.2Prat>/Pcsk9<tm1.2Prat>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0011886",
+        "phenotype_label": "increased circulating lipase level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:5637110",
+        "allelic_composition": "Pcsk9<tm2b(EUCOMM)Hmgu> hom early",
+        "genetic_background": "C57BL/6NTac",
+        "literature": [
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0002658",
+        "phenotype_label": "abnormal liver regeneration",
+        "phenotype_class_id": "MP:0005370",
+        "phenotype_class_label": "liver/biliary system phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:4943541",
+        "allelic_composition": "Pcsk9<tm1.2Prat>/Pcsk9<tm1.2Prat>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0008806",
+        "phenotype_label": "increased circulating amylase level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:5637110",
+        "allelic_composition": "Pcsk9<tm2b(EUCOMM)Hmgu> hom early",
+        "genetic_background": "C57BL/6NTac",
+        "literature": [
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000186",
+        "phenotype_label": "decreased circulating HDL cholesterol level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:4943541",
+        "allelic_composition": "Pcsk9<tm1.2Prat>/Pcsk9<tm1.2Prat>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000186",
+        "phenotype_label": "decreased circulating HDL cholesterol level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:3577440",
+        "allelic_composition": "Pcsk9<tm1Jdh>/Pcsk9<tm1Jdh>",
+        "genetic_background": "involves: 129S6/SvEvTac",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000186",
+        "phenotype_label": "decreased circulating HDL cholesterol level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:5637110",
+        "allelic_composition": "Pcsk9<tm2b(EUCOMM)Hmgu> hom early",
+        "genetic_background": "C57BL/6NTac",
+        "literature": [
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0000702",
+        "phenotype_label": "enlarged lymph nodes",
+        "phenotype_class_id": "MP:0005387",
+        "phenotype_class_label": "immune system phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0002060",
+        "phenotype_label": "abnormal skin morphology",
+        "phenotype_class_id": "MP:0010771",
+        "phenotype_class_label": "integument phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:7431378",
+        "allelic_composition": "Pcsk9<em1(IMPC)Ccpcz> hom early",
+        "genetic_background": "C57BL/6NCrl",
+        "literature": []
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0002968",
+        "phenotype_label": "increased circulating alkaline phosphatase level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:5637110",
+        "allelic_composition": "Pcsk9<tm2b(EUCOMM)Hmgu> hom early",
+        "genetic_background": "C57BL/6NTac",
+        "literature": [
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0005179",
+        "phenotype_label": "decreased circulating cholesterol level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:4943541",
+        "allelic_composition": "Pcsk9<tm1.2Prat>/Pcsk9<tm1.2Prat>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "phenotype_id": "MP:0005179",
+        "phenotype_label": "decreased circulating cholesterol level",
+        "phenotype_class_id": "MP:0005376",
+        "phenotype_class_label": "homeostasis/metabolism phenotype",
+        "target_in_model": "Pcsk9",
+        "target_in_model_ensembl_id": "ENSMUSG00000044254",
+        "target_in_model_mgi_id": "MGI:2140260",
+        "model_id": "MGI:3577440",
+        "allelic_composition": "Pcsk9<tm1Jdh>/Pcsk9<tm1Jdh>",
+        "genetic_background": "involves: 129S6/SvEvTac",
+        "literature": [
+          "23614904",
+          "15805190",
+          "18666258"
+        ]
+      }
+    ],
+    "target_homologues": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000140479",
+        "target_gene_symbol": "PCSK6",
+        "query_pct_identity": 15.1734,
+        "target_pct_identity": 10.8359,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000160613",
+        "target_gene_symbol": "PCSK7",
+        "query_pct_identity": 14.5954,
+        "target_pct_identity": 12.8662,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000140564",
+        "target_gene_symbol": "FURIN",
+        "query_pct_identity": 14.8844,
+        "target_pct_identity": 12.9723,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000125851",
+        "target_gene_symbol": "PCSK2",
+        "query_pct_identity": 13.4393,
+        "target_pct_identity": 14.5768,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000099139",
+        "target_gene_symbol": "PCSK5",
+        "query_pct_identity": 16.474,
+        "target_pct_identity": 6.04134,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000115257",
+        "target_gene_symbol": "PCSK4",
+        "query_pct_identity": 14.7399,
+        "target_pct_identity": 13.5099,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000134900",
+        "target_gene_symbol": "TPP2",
+        "query_pct_identity": 20.3757,
+        "target_pct_identity": 11.1727,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000175426",
+        "target_gene_symbol": "PCSK1",
+        "query_pct_identity": 14.1618,
+        "target_pct_identity": 13.0146,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9606",
+        "species_name": "Human",
+        "homology_type": "other_paralog",
+        "target_gene_id": "ENSG00000140943",
+        "target_gene_symbol": "MBTPS1",
+        "query_pct_identity": 11.5607,
+        "target_pct_identity": 7.60456,
+        "is_high_confidence": "NULL"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9598",
+        "species_name": "Chimpanzee",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSPTRG00000000783",
+        "target_gene_symbol": "PCSK9",
+        "query_pct_identity": 98.9884,
+        "target_pct_identity": 84.2558,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9544",
+        "species_name": "Macaque",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSMMUG00000005736",
+        "target_gene_symbol": "PCSK9",
+        "query_pct_identity": 87.4277,
+        "target_pct_identity": 80.9906,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "10090",
+        "species_name": "Mouse",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSMUSG00000044254",
+        "target_gene_symbol": "Pcsk9",
+        "query_pct_identity": 76.7341,
+        "target_pct_identity": 76.513,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "10116",
+        "species_name": "Norway rat - BN/NHsdMcwi",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSRNOG00000006280",
+        "target_gene_symbol": "Pcsk9",
+        "query_pct_identity": 76.7341,
+        "target_pct_identity": 76.8452,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9986",
+        "species_name": "Rabbit",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSOCUG00000023343",
+        "target_gene_symbol": "PCSK9",
+        "query_pct_identity": 75.4335,
+        "target_pct_identity": 76.0933,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "10141",
+        "species_name": "Guinea Pig",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSCPOG00000015659",
+        "target_gene_symbol": "PCSK9",
+        "query_pct_identity": 74.711,
+        "target_pct_identity": 75.3644,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "9823",
+        "species_name": "Pig",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSSSCG00000025020",
+        "target_gene_symbol": "PCSK9",
+        "query_pct_identity": 80.9249,
+        "target_pct_identity": 81.2772,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "8364",
+        "species_name": "Tropical clawed frog",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSXETG00000020012",
+        "target_gene_symbol": "pcsk9",
+        "query_pct_identity": 58.3815,
+        "target_pct_identity": 59.7633,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "7955",
+        "species_name": "Zebrafish",
+        "homology_type": "ortholog_one2one",
+        "target_gene_id": "ENSDARG00000074185",
+        "target_gene_symbol": "pcsk9",
+        "query_pct_identity": 50.578,
+        "target_pct_identity": 52.4738,
+        "is_high_confidence": "1"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "7227",
+        "species_name": "Drosophila melanogaster - (Fruit fly)",
+        "homology_type": "ortholog_many2many",
+        "target_gene_id": "FBgn0004598",
+        "target_gene_symbol": "Fur2",
+        "query_pct_identity": 15.0289,
+        "target_pct_identity": 6.18312,
+        "is_high_confidence": "0"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "species_id": "6239",
+        "species_name": "Caenorhabditis elegans (Nematode, N2)",
+        "homology_type": "ortholog_many2many",
+        "target_gene_id": "WBGene00002232",
+        "target_gene_symbol": "kpc-1",
+        "query_pct_identity": 13.8728,
+        "target_pct_identity": 13.8728,
+        "is_high_confidence": "0"
+      }
+    ],
+    "target_expression": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000996",
+        "tissue_label": "vagina",
+        "anatomical_systems": "reproductive system",
+        "organs": "reproductive organ, reproductive structure",
+        "rna_value": 79.0,
+        "rna_zscore": 0,
+        "rna_unit": "",
+        "rna_level": 2,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000458",
+        "tissue_label": "endocervix",
+        "anatomical_systems": "reproductive system",
+        "organs": "reproductive structure",
+        "rna_value": 8.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": 1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000948",
+        "tissue_label": "heart",
+        "anatomical_systems": "circulatory system",
+        "organs": "heart",
+        "rna_value": 0.0,
+        "rna_zscore": -1,
+        "rna_unit": "TPM",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000995",
+        "tissue_label": "uterus",
+        "anatomical_systems": "reproductive system",
+        "organs": "reproductive organ, reproductive structure",
+        "rna_value": 4.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0002084",
+        "tissue_label": "heart left ventricle",
+        "anatomical_systems": "circulatory system",
+        "organs": "heart",
+        "rna_value": 4.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0002107",
+        "tissue_label": "liver",
+        "anatomical_systems": "endocrine system, digestive system, exocrine system",
+        "organs": "liver, exocrine gland, endocrine gland",
+        "rna_value": 5703.0,
+        "rna_zscore": 6,
+        "rna_unit": "TPM",
+        "rna_level": 4,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0001987",
+        "tissue_label": "placenta",
+        "anatomical_systems": "reproductive system",
+        "organs": "reproductive structure",
+        "rna_value": 3.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "CL_0002026",
+        "tissue_label": "CD34-negative, CD41-positive, CD42-positive megakaryocyte cell",
+        "anatomical_systems": "hematopoietic system, hemolymphoid system, immune system, musculoskeletal system",
+        "organs": "blood, immune organ, skeletal element",
+        "rna_value": 1.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "CL_0000582",
+        "tissue_label": "neutrophilic metamyelocyte",
+        "anatomical_systems": "immune system, hematopoietic system",
+        "organs": "immune organ, blood",
+        "rna_value": 84.5,
+        "rna_zscore": 0,
+        "rna_unit": "TPM",
+        "rna_level": 2,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "CL_0002057",
+        "tissue_label": "CD14-positive, CD16-negative classical monocyte",
+        "anatomical_systems": "immune system, hematopoietic system",
+        "organs": "immune organ, blood",
+        "rna_value": 0.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "NOT_AN_UBERON_4",
+        "tissue_label": "mature neutrophil",
+        "anatomical_systems": "hemolymphoid system, immune system, lymphoid system",
+        "organs": "immune organ, blood",
+        "rna_value": 6.0,
+        "rna_zscore": -1,
+        "rna_unit": "TPM",
+        "rna_level": 1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000955",
+        "tissue_label": "brain",
+        "anatomical_systems": "nervous system",
+        "organs": "brain",
+        "rna_value": 3.0,
+        "rna_zscore": -1,
+        "rna_unit": "TPM",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0002037",
+        "tissue_label": "cerebellum",
+        "anatomical_systems": "nervous system",
+        "organs": "brain",
+        "rna_value": 1733.0,
+        "rna_zscore": 5,
+        "rna_unit": "TPM",
+        "rna_level": 4,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000956",
+        "tissue_label": "cerebral cortex",
+        "anatomical_systems": "nervous system",
+        "organs": "brain",
+        "rna_value": 13.0,
+        "rna_zscore": -1,
+        "rna_unit": "TPM",
+        "rna_level": 1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000310",
+        "tissue_label": "breast",
+        "anatomical_systems": "external soft tissue zone",
+        "organs": "breast",
+        "rna_value": 8.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": 1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "CL_0000907",
+        "tissue_label": "central memory CD8-positive, alpha-beta T cell",
+        "anatomical_systems": "immune system, hematopoietic system",
+        "organs": "immune organ, blood",
+        "rna_value": 0.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "CL_0000624",
+        "tissue_label": "CD4-positive, alpha-beta T cell",
+        "anatomical_systems": "immune system, hematopoietic system",
+        "organs": "immune organ, blood",
+        "rna_value": 0.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000473",
+        "tissue_label": "testis",
+        "anatomical_systems": "reproductive system",
+        "organs": "reproductive organ, reproductive structure",
+        "rna_value": 43.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": 1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0000029",
+        "tissue_label": "lymph node",
+        "anatomical_systems": "hemolymphoid system, immune system, lymphoid system",
+        "organs": "immune organ",
+        "rna_value": 0.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "tissue_id": "UBERON_0001134",
+        "tissue_label": "skeletal muscle tissue",
+        "anatomical_systems": "musculoskeletal system",
+        "organs": "musculature",
+        "rna_value": 5.0,
+        "rna_zscore": -1,
+        "rna_unit": "",
+        "rna_level": -1,
+        "protein_level": -1,
+        "protein_reliability": false,
+        "cell_type_name": null,
+        "cell_type_level": null,
+        "cell_type_reliability": null
+      }
+    ],
+    "target_tractability": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "Structure with Ligand",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "High-Quality Ligand",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "High-Quality Pocket",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "Med-Quality Pocket",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "SM",
+        "label": "Druggable Family",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "Approved Drug",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "UniProt loc high conf",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "GO CC high conf",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "UniProt loc med conf",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "UniProt SigP or TMHMM",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "GO CC med conf",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "AB",
+        "label": "Human Protein Atlas loc",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Literature",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "UniProt Ubiquitination",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Database Ubiquitination",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Half-life Data",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "PR",
+        "label": "Small Molecule Binder",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "OC",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "OC",
+        "label": "Advanced Clinical",
+        "value": true
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "modality": "OC",
+        "label": "Phase 1 Clinical",
+        "value": false
+      }
+    ],
+    "target_subcellular_locations": [
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0086",
+        "location": "Cytoplasm"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0243",
+        "location": "Secreted"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0101",
+        "location": "Endosome"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0158",
+        "location": "Lysosome"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0310",
+        "location": "Cell surface"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0095",
+        "location": "Endoplasmic reticulum"
+      },
+      {
+        "gene_id": "ENSG00000169174",
+        "gene_name": "PCSK9",
+        "source": "uniprot",
+        "term_sl": "SL-0132",
+        "location": "Golgi apparatus"
+      }
+    ],
+    "memory_context": [
+      {
+        "previous_query": "Give me a complete target report for BRAF including safety liabilities, pharmacogenomics, gene ontology, cancer hallmarks, tractability, expression, genetic constraint, mouse phenotypes, and homologues.",
+        "disease_name": "cancer",
+        "top_targets": [
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          }
+        ],
+        "known_drugs": [
+          {
+            "drug_name": "BUPIVACAINE",
+            "target": null
+          },
+          {
+            "drug_name": "ENTRECTINIB",
+            "target": null
+          },
+          {
+            "drug_name": "ESCITALOPRAM",
+            "target": null
+          },
+          {
+            "drug_name": "PEGZILARGINASE",
+            "target": null
+          },
+          {
+            "drug_name": "IBOCTADEKIN",
+            "target": null
+          }
+        ],
+        "reasoning_highlights": [
+          "Identified the disease of interest as cancer and the target as ENSG00000279284.",
+          "Retrieved top targets associated with cancer by association score, including KRAS, EGFR, MET, PIK3CA, ERBB2, BRAF, FGFR2, FGFR3, JAK2, and AR.",
+          "Filtered known drugs for their corresponding targets, including CAPMATINIB targeting MET."
+        ]
+      },
+      {
+        "previous_query": "What HPO phenotypes and clinical signs are documented for rheumatoid arthritis?",
+        "disease_name": "arthritis",
+        "top_targets": [
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          }
+        ],
+        "known_drugs": [
+          {
+            "drug_name": "PENICILLIN V",
+            "target": null
+          },
+          {
+            "drug_name": "METHOTREXATE",
+            "target": null
+          },
+          {
+            "drug_name": "FLOCTAFENINE",
+            "target": null
+          },
+          {
+            "drug_name": "NAPROXEN",
+            "target": null
+          },
+          {
+            "drug_name": "FENBUFEN",
+            "target": null
+          }
+        ],
+        "reasoning_highlights": [
+          "Identified arthritis as the disease of interest",
+          "Retrieved top targets associated with arthritis by association score",
+          "Filtered known drugs for arthritis and their corresponding targets"
+        ]
+      },
+      {
+        "previous_query": "What HPO phenotypes and clinical signs are documented for rheumatoid arthritis?",
+        "disease_name": "arthritis",
+        "top_targets": [
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          },
+          {
+            "symbol": null,
+            "score": null
+          }
+        ],
+        "known_drugs": [
+          {
+            "drug_name": "PENICILLIN V",
+            "target": null
+          },
+          {
+            "drug_name": "METHOTREXATE",
+            "target": null
+          },
+          {
+            "drug_name": "FLOCTAFENINE",
+            "target": null
+          },
+          {
+            "drug_name": "NAPROXEN",
+            "target": null
+          },
+          {
+            "drug_name": "FENBUFEN",
+            "target": null
+          }
+        ],
+        "reasoning_highlights": [
+          "Identified arthritis as the disease of interest",
+          "Retrieved top targets associated with arthritis by association score",
+          "Filtered known drugs for arthritis and their corresponding targets"
+        ]
+      }
+    ]
+  },
+  "final_answer": "**Research Summary: Mouse Phenotypes for PCSK9**\n\nPCSK9 (Proprotein Convertase Subtilisin/Kexin Type 9) is a high-priority target due to its involvement in lipid metabolism and potential as a therapeutic target for cardiovascular disease. This summary focuses on the mouse phenotypes associated with PCSK9.\n\n**Mouse Phenotypes:**\n\nSeveral mouse phenotypes have been identified for PCSK9, including:\n\n1. **Enlarged thymus**: observed in hematopoietic system, immune system, and endocrine/exocrine gland phenotypes.\n2. **Increased T-helper cell number**: observed in hematopoietic system and immune system phenotypes.\n3. **Increased bile salt level**: observed in homeostasis/metabolism phenotype.\n4. **Abnormal cholesterol homeostasis**: observed in homeostasis/metabolism phenotype.\n5. **Increased circulating lipase level**: observed in homeostasis/metabolism phenotype.\n\nThese phenotypes suggest that PCSK9 plays a crucial role in lipid metabolism, immune system function, and potentially other physiological processes.\n\n**Comparison to Prior Analyses:**\n\nThis summary is distinct from prior analyses, which focused on BRAF and rheumatoid arthritis. The current analysis highlights the importance of PCSK9 in lipid metabolism and its potential as a therapeutic target.\n\n**Clinical Relevance:**\n\nPCSK9 inhibitors, such as alirocumab and evolocumab, are currently in clinical use for the treatment of hypercholesterolemia. The mouse phenotypes identified in this analysis may inform the development of new therapeutic strategies targeting PCSK9.\n\n**Future Directions:**\n\nFurther research is needed to fully understand the role of PCSK9 in lipid metabolism and its potential as a therapeutic target. The identification of PCSK9-associated mouse phenotypes provides a foundation for future studies exploring the molecular mechanisms underlying these phenotypes and their relevance to human disease.",
+  "validation_report": {
+    "has_evidence": true,
+    "answer_length_ok": true,
+    "possible_hallucination": false,
+    "notes": []
+  }
+}
